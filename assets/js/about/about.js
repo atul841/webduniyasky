@@ -1,0 +1,1 @@
+let auTl=gsap.timeline();auTl.from("#guarantee_text1,#guarantee_text2,.black-dashed_lines",{yPercent:100,opacity:0,duration:.6,stagger:.1}),auTl.from(".company_details_box .company_details",{opacity:0,xPercent:-100,duration:.8},"<+0.2").from(".image_container img",{opacity:0,yPercent:100,duration:.7});
